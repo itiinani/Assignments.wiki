@@ -1,4 +1,6 @@
+
 # Magic Doors
+![](https://cloud.githubusercontent.com/assets/25359749/22431306/13dbe6bc-e6df-11e6-84cc-007984cfcdb9.jpg)
 
 ## Problem 
 Access Control doors are being used in offices and universities to keep out people who are not supposed to enter an area. Commonly observed access control system uses fingerprint scanner or card scanner. Both kinds of access control require some manual work by the person entering  into the room. We are looking for a  solution where no manual work is required(no finger print scanning, no card swiping)?
