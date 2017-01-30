@@ -1,6 +1,5 @@
 
 # Magic Doors
-![](https://cloud.githubusercontent.com/assets/25359749/22431306/13dbe6bc-e6df-11e6-84cc-007984cfcdb9.jpg)
 
 ## Problem 
 Access Control doors are being used in offices and universities to keep out people who are not supposed to enter an area. Commonly observed access control system uses fingerprint scanner or card scanner. Both kinds of access control require some manual work by the person entering  into the room. We are looking for a  solution where no manual work is required(no finger print scanning, no card swiping)?
@@ -13,6 +12,9 @@ Door opens automatically as soon as the user approaches it and if he has access 
 2. Chip or a detector on door that detects nearby devices connected to the network. 
 
 3. As soon as person approaches the door MAC address of his mobile phone is matched with the central database and if a match is found then he has the access to that room and door will get opened.
+
+![](https://cloud.githubusercontent.com/assets/25359749/22431306/13dbe6bc-e6df-11e6-84cc-007984cfcdb9.jpg)
+![](https://cloud.githubusercontent.com/assets/25359749/22431398/61c6077c-e6df-11e6-9c95-4a2511e92eea.jpg)
 
 ## Affordances
 1. We are assuming that user has basic smartphones with Wi-Fi and Bluetooth connectivity. He can download the application to register himself for the access control.
