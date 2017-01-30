@@ -7,7 +7,7 @@ Access Control doors are being used in offices and universities to keep out peop
 ## Solution
 Door opens automatically as soon as the user approaches it and if he has access to that area.
 
-1. Create an application that can be downloaded on mobile phones of user to register the device on central server so that MAC   address of device will be stored in the database.
+1. Register the mobile phone of user on central server so that MAC address of device will be stored in the database with his unique ID and required access control. For registration,a simple application can be created that can be downloaded on user's mobile phone.
 
 2. Chip or a detector on door that detects nearby devices connected to the network. 
 
