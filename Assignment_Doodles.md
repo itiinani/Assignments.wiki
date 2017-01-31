@@ -16,6 +16,17 @@ Door opens automatically as soon as the user approaches it and if he has access 
 ![](https://cloud.githubusercontent.com/assets/25359749/22431306/13dbe6bc-e6df-11e6-84cc-007984cfcdb9.jpg)
 ![](https://cloud.githubusercontent.com/assets/25359749/22431398/61c6077c-e6df-11e6-9c95-4a2511e92eea.jpg)
 
+## Gulf of Execution
+1. Intentions or Goal - to enter the room
+2. Action Specification - walk towards the door
+3. Interface mechanism - moves in the range of the detector with the smartphone
+
+## Gulf of Evaluation  
+1. Interface Display - LED blinks green on the detector and door opens.
+ or LED blinks red.Door still closed.
+2. Interpretation - access granted if door opens or access denied if LED blinks red and door closed.
+3. Evaluation - As per user he registered his mobile phone through access control application and is able to enter the rooms in which he has access to.He has accomplished his goal to enter the room.
+
 ## Affordances
 1. We are assuming that user has basic smartphones with Wi-Fi and Bluetooth connectivity. He can download the application to register himself for the access control.
 2. The affordances of Chip or a detector near the door that would capture a particular range and are able to detect devices.
@@ -33,7 +44,7 @@ This system can be tested on students of a university. Students can register in 
 Student’s ID would be linked to the courses he has taken. This access control system can be implemented on lab’s and classroom doors as well so that students who have not enrolled for a particular course would not be able to enter the labs and classrooms of that course.
 
 ### Evaluation-
-we can take a test case of 100 people entering through the magic door.50 with access and 50 without access.
+we can take a test case of 100 people entering through the magic door.50 with access and 50 without access.(Distributed cognition).
  
 SUCCESS-
 1.Green light blinks and door opens for students who have access the room.
