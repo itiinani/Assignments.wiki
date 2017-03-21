@@ -1,3 +1,6 @@
 github Repository: https://github.com/JesseTG/Wiirdo
 
 The repository includes codes for processing and visualization of the sensor.
+
+related doĉumentation can be found on my teammate's page-
+https://github.com/JesseTG/jessetg.github.io/blob/master/_posts/2017-03-20-doing-wiird-things.md
